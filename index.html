@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Security Assessment - Subdomain Takeover PoC</title></head>
+<body style="font-family: monospace; padding: 40px; background: #1a1a2e; color: #00ff41;">
+<h1>SUBDOMAIN TAKEOVER - PROOF OF CONCEPT</h1>
+<p>This page is served from <strong>www.seatown.com.sg</strong></p>
+<p>Assessment date: 2026-03-15</p>
+<p>Controlled by: OpenClaw Blue Team</p>
+<hr>
+<p>If you can read this page at https://www.seatown.com.sg/, the CNAME vulnerability is confirmed.</p>
+<p>The DNS CNAME record for www.seatown.com.sg points to a GitHub Pages site that was unclaimed.</p>
+<p style="color: #ff4444;"><strong>THIS IS A CONTROLLED SECURITY TEST - NOT MALICIOUS</strong></p>
+<hr>
+<p>Remediation: Remove the CNAME record for www.seatown.com.sg from DNS</p>
+</body>
+</html>
